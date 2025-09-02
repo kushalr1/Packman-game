@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pacman</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+         <div class="scoreBoard">
+        <span class="score">Score: 0</span>      <vertical-line>|</vertical-line>
+        <span class="lives">Lives: 5</span>
+        <button class="restart" aria-label="Restart">Restart</button>
+    </div>
+        <div class="grid" role="grid" aria-label="Pacman board"></div>
+        <div class="overlay hidden">
+            <div class="overlay-content">
+                <h1 class="overlay-title"></h1>
+                <p class="overlay-subtitle"></p>
+                <button class="overlay-restart">Play Again</button>
+            </div>
+        </div>
+   
+            <script src="pacman.js"></script>
+    </body>
+</html>
